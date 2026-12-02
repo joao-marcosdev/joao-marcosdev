@@ -8,6 +8,8 @@ Busco constantemente aprimorar meus conhecimentos em programação e engenharia 
 
 Tenho grande interesse nas áreas de **Inteligência Artificial, Cibersegurança e Automação de Sistemas**, buscando construir uma carreira sólida no mercado de tecnologia.
 
+Também sou **vibecoder**: uso o **[Claude Code](https://claude.com/claude-code)** como parceiro de desenvolvimento para transformar ideias em código, acelerar a criação de projetos e aprender na prática.
+
 ---
 
 ## 💻 Tecnologias e conhecimentos
@@ -19,6 +21,7 @@ Tenho grande interesse nas áreas de **Inteligência Artificial, Cibersegurança
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 - Lógica de programação
 - Programação com C#
@@ -27,6 +30,16 @@ Tenho grande interesse nas áreas de **Inteligência Artificial, Cibersegurança
 - Modelagem de banco de dados
 - Engenharia de requisitos
 - Desenvolvimento de software
+
+---
+
+## 🤖 Vibecoding com Claude Code
+
+Sou adepto do **vibecoding**: desenvolvo descrevendo em linguagem natural o que quero construir e trabalho junto com a IA até chegar ao resultado.
+
+- Uso o **Claude Code** no dia a dia para programar, refatorar e depurar
+- Crio projetos e automações com apoio de IA
+- Reviso e entendo o código gerado para aprender com cada projeto
 
 ---
 
